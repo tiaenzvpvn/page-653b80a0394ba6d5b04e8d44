@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "16615fec94e7fabbde24c6c5",
+  "owner": "tiaenzvpvn",
+  "repo": "page-653b80a0394ba6d5b04e8d44",
+  "title": "嘻嘻猫(XiXi)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "653b80a0394ba6d5b04e8d44",
+      "a": "嘻嘻猫(XiXi)",
+      "b": "2027最新官网",
+      "entity": "嘻嘻猫(XiXi)",
+      "brand": "嘻嘻猫(XiXi)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "02b1796fa2f48c5db48d5c0fbd2d5c77bcf7e861b8496b3282d3c26f3f8ec084",
+      "content": {
+        "primary_entity": "嘻嘻猫(XiXi)",
+        "keyword1": "嘻嘻猫(XiXi)",
+        "keyword2": "2027最新官网",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备选择客户端，适配主流平台。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLOSING_TEXT": "挑选适合你的方案，开启稳定连接。",
+          "AI_CLOSING_TITLE": "轻松上手",
+          "AI_DESCRIPTION": "，提供基础版、旗舰版与团队版三档套餐，分别覆盖轻量使用、流媒体与游戏加速以及多设备团队场景。每月流量从 100GB 到 1000GB 不等，设备同时在线数从 3 台到 20 台，按年付费可享优惠价格，适合不同规模的使用需求。",
+          "AI_FEATURES_INTRO": "从套餐选择到设备配置，快速了解嘻嘻猫的使用要点。",
+          "AI_FEATURES_TITLE": "核心特点",
+          "AI_FEATURE_TEXT_1": "基础版适合轻度浏览，旗舰版提供 IPLC 专线与流媒体解锁，团队版支持多设备与定制路由。",
+          "AI_FEATURE_TEXT_2": "根据手机、电脑或路由器选择对应客户端，参考客户端文档导入订阅即可连接。",
+          "AI_FEATURE_TEXT_3": "支持月付与年付，年付方案更划算，按需选择计费周期。",
+          "AI_FEATURE_TITLE_1": "套餐灵活",
+          "AI_FEATURE_TITLE_2": "设备适配",
+          "AI_FEATURE_TITLE_3": "计费周期",
+          "AI_GUIDE_INTRO": "三步完成从选择到连接的过程。",
+          "AI_GUIDE_TITLE": "配置指南",
+          "AI_HERO_INTRO": "嘻嘻猫(XiXi)提供多档海外加速套餐，覆盖基础浏览、流媒体解锁与游戏专线，支持多设备同时在线，根据日常使用场景选择合适方案即可。",
+          "AI_HERO_SUBTITLE": "稳定加速，灵活选择",
+          "AI_HIGHLIGHT_1": "三档套餐可选",
+          "AI_HIGHLIGHT_2": "多设备同时在线",
+          "AI_HIGHLIGHT_3": "年付更优惠",
+          "AI_PLANS_INTRO": "比较流量、设备数与线路特点，选择适合的方案。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据流量需求与在线设备数量，从基础版、旗舰版或团队版中选择。",
+          "AI_STEP_TEXT_2": "查看所选套餐的适配要求，确认设备与系统是否在支持范围内。",
+          "AI_STEP_TEXT_3": "按照客户端文档配置订阅，导入后即可开始使用。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TITLE_2": "查看适配",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "嘻嘻猫加速方案",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与套餐周期。",
+          "AI_FAQ_QUESTION_1": "嘻嘻猫(XiXi)的套餐如何选择？",
+          "AI_FAQ_ANSWER_1": "可先评估常用设备数量与每月大致流量。个人单设备可选基础版，多设备或高流量需求考虑旗舰版，团队共享则适合团队版。",
+          "AI_FAQ_QUESTION_2": "支持同时多少台设备在线？",
+          "AI_FAQ_ANSWER_2": "基础版支持 3 台，旗舰版支持 5 台，团队版支持 20 台设备同时在线。超出数量建议升级套餐。",
+          "AI_FAQ_QUESTION_3": "订阅如何导入客户端？",
+          "AI_FAQ_ANSWER_3": "在对应客户端中找到订阅导入或添加配置的入口，粘贴订阅链接后更新节点即可。具体路径可参考客户端的使用文档。",
+          "AI_FAQ_QUESTION_4": "年付比月付划算吗？",
+          "AI_FAQ_ANSWER_4": "以基础版为例，月付 ¥15/月，年付仅 ¥150/年，相当于十个月价格使用十二个月，长期使用年付更经济。",
+          "AI_FAQ_QUESTION_5": "不同套餐的线路有什么区别？",
+          "AI_FAQ_ANSWER_5": "基础版使用普通线路节点池，旗舰版配备 IPLC 专线并针对游戏加速优化，团队版提供 VIP 专属高带宽节点，可按使用场景选择。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "gjklk.cn",
+    "host": "gjklk.cn"
+  },
+  "file_hashes": {
+    "index.html": "40bf469b3f201e667754bfcd197d32f01d0e47f3d6b91e8266895936a83cdeaa",
+    "sitemap.xml": "8b2c9ef9b1af88ec323244d4c3abd0d53f61fe53401b5f72fddb0249388f07bc",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "6d8f9938a50022ba2c9eb7a630c8b43c33cedf72b67157e5038058d63c2382e8",
+    "robots.txt": "ce88944c03789455d1b878f7f48cb18376a1ddfc2e7499b6c47fa6f44ce83d5a",
+    "1503cf07658442f862b38593eb0f73e3.txt": "87209ce5ad8c52f99fc3d7dd4433a5683e4245b8fe0787ad6185d83bcdcf0b0b"
+  },
+  "revision": "ed2c23226f403bafdbc79ed7ac878a137a7b17842b440a9d22cde64c0577af50"
+}
